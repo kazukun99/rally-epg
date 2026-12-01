@@ -1,56 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
-  <!-- Generated at 2026-12-01T02:23:06.656488+00:00 -->
+  <!-- Generated at 2026-12-01T21:20:31.212365+00:00 -->
   <channel id="rally.tv">
     <display-name>Rally.TV</display-name>
   </channel>
-  <programme start="20261124004003 +0000" stop="20261124013218 +0000" channel="rally.tv">
-    <title lang="ja">Rally Intermission</title>
-  </programme>
-  <programme start="20261124013218 +0000" stop="20261124022433 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Sweden 2023</title>
-  </programme>
-  <programme start="20261124022433 +0000" stop="20261124031648 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Guanajuato Rally MÃ©xico 2023</title>
-  </programme>
-  <programme start="20261124031648 +0000" stop="20261124040903 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Croatia Rally 2023</title>
-  </programme>
-  <programme start="20261124040903 +0000" stop="20261124050118 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Vodafone Rally de Portugal 2023</title>
-  </programme>
-  <programme start="20261124050118 +0000" stop="20261124055333 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Italia Sardegna 2023</title>
-  </programme>
-  <programme start="20261124055333 +0000" stop="20261124064548 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Safari Rally Kenya 2023</title>
-  </programme>
-  <programme start="20261124064548 +0000" stop="20261124073820 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Estonia 2023</title>
-  </programme>
-  <programme start="20261124073820 +0000" stop="20261124083048 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Chile Bio BÃ­o 2023</title>
-  </programme>
-  <programme start="20261124083048 +0000" stop="20261124092324 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Finland 2023</title>
-  </programme>
-  <programme start="20261124092324 +0000" stop="20261124101554 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | EKO Acropolis Rally Greece 2023</title>
-  </programme>
-  <programme start="20261124101554 +0000" stop="20261124110827 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Central European Rally 2023</title>
-  </programme>
-  <programme start="20261124110827 +0000" stop="20261124120101 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | FORUM8 Rally Japan 2023</title>
-  </programme>
-  <programme start="20261124120101 +0000" stop="20261124125316 +0000" channel="rally.tv">
-    <title lang="ja">Season Review | WRC 2023</title>
-  </programme>
-  <programme start="20261124125316 +0000" stop="20261124134531 +0000" channel="rally.tv">
-    <title lang="ja">WRC2 Season Review | WRC 2023</title>
-  </programme>
   <programme start="20261124134531 +0000" stop="20261124143746 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rallye Monte-Carlo 2023</title>
+    <title lang="ja">Rally Intermission</title>
   </programme>
   <programme start="20261124143746 +0000" stop="20261124153001 +0000" channel="rally.tv">
     <title lang="ja">Full Event Highlights | Rally Sweden 2023</title>
@@ -1168,7 +1123,7 @@
   <channel id="rally.tv.fast">
     <display-name>Rally.TV FAST+</display-name>
   </channel>
-  <programme start="20261124004003 +0000" stop="20261206050731 +0000" channel="rally.tv.fast">
+  <programme start="20261124134531 +0000" stop="20261206050731 +0000" channel="rally.tv.fast">
     <title lang="ja">Rally.TV FAST Channel (24/7 Highlights)</title>
   </programme>
 </tv>
