@@ -1,98 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
-  <!-- Generated at 2026-12-01T21:20:31.212365+00:00 -->
+  <!-- Generated at 2026-12-02T17:30:01.607853+00:00 -->
   <channel id="rally.tv">
     <display-name>Rally.TV</display-name>
   </channel>
-  <programme start="20261124134531 +0000" stop="20261124143746 +0000" channel="rally.tv">
-    <title lang="ja">Rally Intermission</title>
-  </programme>
-  <programme start="20261124143746 +0000" stop="20261124153001 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Sweden 2023</title>
-  </programme>
-  <programme start="20261124153001 +0000" stop="20261124162216 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Guanajuato Rally MÃ©xico 2023</title>
-  </programme>
-  <programme start="20261124162216 +0000" stop="20261124171432 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Croatia Rally 2023</title>
-  </programme>
-  <programme start="20261124171432 +0000" stop="20261124180647 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Vodafone Rally de Portugal 2023</title>
-  </programme>
-  <programme start="20261124180647 +0000" stop="20261124185902 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Italia Sardegna 2023</title>
-  </programme>
-  <programme start="20261124185902 +0000" stop="20261124195117 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Safari Rally Kenya 2023</title>
-  </programme>
-  <programme start="20261124195117 +0000" stop="20261124204349 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Estonia 2023</title>
-  </programme>
-  <programme start="20261124204349 +0000" stop="20261124213617 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Chile Bio BÃ­o 2023</title>
-  </programme>
-  <programme start="20261124213617 +0000" stop="20261124222853 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Finland 2023</title>
-  </programme>
-  <programme start="20261124222853 +0000" stop="20261124232123 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | EKO Acropolis Rally Greece 2023</title>
-  </programme>
-  <programme start="20261124232123 +0000" stop="20261125001356 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Central European Rally 2023</title>
-  </programme>
-  <programme start="20261125001356 +0000" stop="20261125010630 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | FORUM8 Rally Japan 2023</title>
-  </programme>
-  <programme start="20261125010630 +0000" stop="20261125015845 +0000" channel="rally.tv">
-    <title lang="ja">Season Review | WRC 2023</title>
-  </programme>
-  <programme start="20261125015845 +0000" stop="20261125025100 +0000" channel="rally.tv">
-    <title lang="ja">WRC2 Season Review | WRC 2023</title>
-  </programme>
-  <programme start="20261125025100 +0000" stop="20261125034327 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125034327 +0000" stop="20261125044215 +0000" channel="rally.tv">
-    <title lang="ja">SS1 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125044215 +0000" stop="20261125054223 +0000" channel="rally.tv">
-    <title lang="ja">SS2 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125054223 +0000" stop="20261125061226 +0000" channel="rally.tv">
-    <title lang="ja">Episode 1: David vs Goliath | More Than Machine</title>
-  </programme>
-  <programme start="20261125061226 +0000" stop="20261125070920 +0000" channel="rally.tv">
-    <title lang="ja">SS3 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125070920 +0000" stop="20261125080711 +0000" channel="rally.tv">
-    <title lang="ja">SS4 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125080711 +0000" stop="20261125085534 +0000" channel="rally.tv">
-    <title lang="ja">SS5 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125085534 +0000" stop="20261125092318 +0000" channel="rally.tv">
-    <title lang="ja">Episode 2: Redemption | More Than Machine</title>
-  </programme>
-  <programme start="20261125092318 +0000" stop="20261125100939 +0000" channel="rally.tv">
-    <title lang="ja">SS6 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125100939 +0000" stop="20261125105739 +0000" channel="rally.tv">
-    <title lang="ja">SS7 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125105739 +0000" stop="20261125114701 +0000" channel="rally.tv">
-    <title lang="ja">SS8 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125114701 +0000" stop="20261125123640 +0000" channel="rally.tv">
-    <title lang="ja">SS9 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125123640 +0000" stop="20261125132907 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Vodafone Rally de Portugal 2024</title>
-  </programme>
-  <programme start="20261125132907 +0000" stop="20261125141133 +0000" channel="rally.tv">
-    <title lang="ja">SS10 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
-  </programme>
   <programme start="20261125141133 +0000" stop="20261125151028 +0000" channel="rally.tv">
-    <title lang="ja">SS11 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
+    <title lang="ja">Rally Intermission</title>
   </programme>
   <programme start="20261125151028 +0000" stop="20261125161633 +0000" channel="rally.tv">
     <title lang="ja">SS12 Full Stage Replay | Vodafone Rally de Portugal 2024</title>
@@ -1123,7 +1036,7 @@
   <channel id="rally.tv.fast">
     <display-name>Rally.TV FAST+</display-name>
   </channel>
-  <programme start="20261124134531 +0000" stop="20261206050731 +0000" channel="rally.tv.fast">
+  <programme start="20261125141133 +0000" stop="20261206050731 +0000" channel="rally.tv.fast">
     <title lang="ja">Rally.TV FAST Channel (24/7 Highlights)</title>
   </programme>
 </tv>
