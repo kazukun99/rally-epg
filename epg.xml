@@ -1,59 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
-  <!-- Generated at 2026-12-10T04:15:16.336607+00:00 -->
+  <!-- Generated at 2026-12-10T19:52:55.184951+00:00 -->
   <channel id="rally.tv">
     <display-name>Rally.TV</display-name>
   </channel>
-  <programme start="20261203043256 +0000" stop="20261203052624 +0000" channel="rally.tv">
-    <title lang="ja">Rally Intermission</title>
-  </programme>
-  <programme start="20261203052624 +0000" stop="20261203061950 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Sweden 2026</title>
-  </programme>
-  <programme start="20261203061950 +0000" stop="20261203071313 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Safari Rally Kenya 2026</title>
-  </programme>
-  <programme start="20261203071313 +0000" stop="20261203080638 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Croatia Rally 2026</title>
-  </programme>
-  <programme start="20261203080638 +0000" stop="20261203090005 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Islas Canarias 2026</title>
-  </programme>
-  <programme start="20261203090005 +0000" stop="20261203095330 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Vodafone Rally de Portugal 2026</title>
-  </programme>
-  <programme start="20261203095330 +0000" stop="20261203104655 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | FORUM8 Rally Japan 2026</title>
-  </programme>
-  <programme start="20261203104655 +0000" stop="20261203114020 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | EKO Acropolis Rally Greece 2026</title>
-  </programme>
-  <programme start="20261203114020 +0000" stop="20261203123345 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Delfi Rally Estonia 2026</title>
-  </programme>
-  <programme start="20261203123345 +0000" stop="20261203132711 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Secto Rally Finland 2026</title>
-  </programme>
-  <programme start="20261203132711 +0000" stop="20261203142037 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | ueno Rally del Paraguay 2026</title>
-  </programme>
-  <programme start="20261203142037 +0000" stop="20261203151402 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Chile BiobÃ­o 2026</title>
-  </programme>
-  <programme start="20261203151402 +0000" stop="20261203160725 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Italia Sardegna 2026</title>
-  </programme>
-  <programme start="20261203160725 +0000" stop="20261203165940 +0000" channel="rally.tv">
-    <title lang="ja">Season Review | WRC 2026</title>
-  </programme>
-  <programme start="20261203165940 +0000" stop="20261203175309 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rallye Monte-Carlo 2026</title>
-  </programme>
-  <programme start="20261203175309 +0000" stop="20261203184635 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Sweden 2026</title>
-  </programme>
   <programme start="20261203184635 +0000" stop="20261203193958 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Safari Rally Kenya 2026</title>
+    <title lang="ja">Rally Intermission</title>
   </programme>
   <programme start="20261203193958 +0000" stop="20261203203323 +0000" channel="rally.tv">
     <title lang="ja">Full Event Highlights | Croatia Rally 2026</title>
@@ -958,7 +910,7 @@
   <channel id="rally.tv.fast">
     <display-name>Rally.TV FAST+</display-name>
   </channel>
-  <programme start="20261203043256 +0000" stop="20261212055305 +0000" channel="rally.tv.fast">
+  <programme start="20261203184635 +0000" stop="20261212055305 +0000" channel="rally.tv.fast">
     <title lang="ja">Rally.TV FAST Channel (24/7 Highlights)</title>
   </programme>
 </tv>
