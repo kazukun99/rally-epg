@@ -1,35 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
-  <!-- Generated at 2026-12-17T13:18:14.398833+00:00 -->
+  <!-- Generated at 2026-12-17T19:04:19.261899+00:00 -->
   <channel id="rally.tv">
     <display-name>Rally.TV</display-name>
   </channel>
-  <programme start="20261210125919 +0000" stop="20261210130844 +0000" channel="rally.tv">
-    <title lang="ja">Rally Intermission</title>
-  </programme>
-  <programme start="20261210130844 +0000" stop="20261210132223 +0000" channel="rally.tv">
-    <title lang="ja">Top 10 most dramatic Wolf Power Stages</title>
-  </programme>
-  <programme start="20261210132223 +0000" stop="20261210141438 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | XION Rally Argentina 2019</title>
-  </programme>
-  <programme start="20261210141438 +0000" stop="20261210150653 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Argentina 2014</title>
-  </programme>
-  <programme start="20261210150653 +0000" stop="20261210154416 +0000" channel="rally.tv">
-    <title lang="ja">Episode 1: The Fog of War | More Than Machine S3</title>
-  </programme>
-  <programme start="20261210154416 +0000" stop="20261210163631 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Argentina 2013</title>
-  </programme>
-  <programme start="20261210163631 +0000" stop="20261210164359 +0000" channel="rally.tv">
-    <title lang="ja">Top 10 Co-Driver Moments</title>
-  </programme>
-  <programme start="20261210164359 +0000" stop="20261210173614 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Rally Argentina 2013</title>
-  </programme>
   <programme start="20261210173614 +0000" stop="20261210182829 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | XION Rally Argentina 2015</title>
+    <title lang="ja">Rally Intermission</title>
   </programme>
   <programme start="20261210182829 +0000" stop="20261210190551 +0000" channel="rally.tv">
     <title lang="ja">Episode 1: The Fog of War | More Than Machine S3</title>
@@ -1276,7 +1252,7 @@
   <channel id="rally.tv.fast">
     <display-name>Rally.TV FAST+</display-name>
   </channel>
-  <programme start="20261210125919 +0000" stop="20261224022118 +0000" channel="rally.tv.fast">
+  <programme start="20261210173614 +0000" stop="20261224022118 +0000" channel="rally.tv.fast">
     <title lang="ja">Rally.TV FAST Channel (24/7 Highlights)</title>
   </programme>
 </tv>
