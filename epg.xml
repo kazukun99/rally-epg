@@ -1,26 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
-  <!-- Generated at 2026-12-18T16:19:12.842486+00:00 -->
+  <!-- Generated at 2026-12-18T21:12:12.789019+00:00 -->
   <channel id="rally.tv">
     <display-name>Rally.TV</display-name>
   </channel>
-  <programme start="20261211143052 +0000" stop="20261211151618 +0000" channel="rally.tv">
-    <title lang="ja">Rally Intermission</title>
-  </programme>
-  <programme start="20261211151618 +0000" stop="20261211152027 +0000" channel="rally.tv">
-    <title lang="ja">Raw Rally | Rally Chile BiobÃ­o 2026</title>
-  </programme>
-  <programme start="20261211152027 +0000" stop="20261211160144 +0000" channel="rally.tv">
-    <title lang="ja">SS11 Full Replay | Guanajuato Rally MÃ©xico 2023</title>
-  </programme>
-  <programme start="20261211160144 +0000" stop="20261211161523 +0000" channel="rally.tv">
-    <title lang="ja">Top 10 most dramatic Wolf Power Stages</title>
-  </programme>
-  <programme start="20261211161523 +0000" stop="20261211165818 +0000" channel="rally.tv">
-    <title lang="ja">SS12 Full Replay | Guanajuato Rally MÃ©xico 2023</title>
-  </programme>
   <programme start="20261211165818 +0000" stop="20261211175033 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Guanajuato Rally MÃ©xico 2023</title>
+    <title lang="ja">Rally Intermission</title>
   </programme>
   <programme start="20261211175033 +0000" stop="20261211185058 +0000" channel="rally.tv">
     <title lang="ja">SS13 Full Replay | Guanajuato Rally MÃ©xico 2023</title>
@@ -1156,7 +1141,7 @@
   <channel id="rally.tv.fast">
     <display-name>Rally.TV FAST+</display-name>
   </channel>
-  <programme start="20261211143052 +0000" stop="20261224022118 +0000" channel="rally.tv.fast">
+  <programme start="20261211165818 +0000" stop="20261224022118 +0000" channel="rally.tv.fast">
     <title lang="ja">Rally.TV FAST Channel (24/7 Highlights)</title>
   </programme>
 </tv>
