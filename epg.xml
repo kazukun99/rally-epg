@@ -1,35 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
-  <!-- Generated at 2026-12-18T21:12:12.789019+00:00 -->
+  <!-- Generated at 2026-12-19T00:36:23.080448+00:00 -->
   <channel id="rally.tv">
     <display-name>Rally.TV</display-name>
   </channel>
-  <programme start="20261211165818 +0000" stop="20261211175033 +0000" channel="rally.tv">
-    <title lang="ja">Rally Intermission</title>
-  </programme>
-  <programme start="20261211175033 +0000" stop="20261211185058 +0000" channel="rally.tv">
-    <title lang="ja">SS13 Full Replay | Guanajuato Rally MÃ©xico 2023</title>
-  </programme>
-  <programme start="20261211185058 +0000" stop="20261211185507 +0000" channel="rally.tv">
-    <title lang="ja">Raw Rally | Rally Islas Canarias 2026</title>
-  </programme>
-  <programme start="20261211185507 +0000" stop="20261211193000 +0000" channel="rally.tv">
-    <title lang="ja">SS14 Full Replay | Guanajuato Rally MÃ©xico 2023</title>
-  </programme>
-  <programme start="20261211193000 +0000" stop="20261211194141 +0000" channel="rally.tv">
-    <title lang="ja">Top 10 craziest moments of the 2026 WRC season</title>
-  </programme>
-  <programme start="20261211194141 +0000" stop="20261211202440 +0000" channel="rally.tv">
-    <title lang="ja">SS16 Full Replay | Guanajuato Rally MÃ©xico 2023</title>
-  </programme>
-  <programme start="20261211202440 +0000" stop="20261211210203 +0000" channel="rally.tv">
-    <title lang="ja">Episode 1: The Fog of War | More Than Machine S3</title>
-  </programme>
-  <programme start="20261211210203 +0000" stop="20261211220050 +0000" channel="rally.tv">
-    <title lang="ja">SS17 Full Replay | Guanajuato Rally MÃ©xico 2023</title>
-  </programme>
   <programme start="20261211220050 +0000" stop="20261211220540 +0000" channel="rally.tv">
-    <title lang="ja">Raw Rally | Rally Italia Sardegna 2026</title>
+    <title lang="ja">Rally Intermission</title>
   </programme>
   <programme start="20261211220540 +0000" stop="20261211225209 +0000" channel="rally.tv">
     <title lang="ja">SS18 Full Replay | Guanajuato Rally MÃ©xico 2023</title>
@@ -1141,7 +1117,7 @@
   <channel id="rally.tv.fast">
     <display-name>Rally.TV FAST+</display-name>
   </channel>
-  <programme start="20261211165818 +0000" stop="20261224022118 +0000" channel="rally.tv.fast">
+  <programme start="20261211220050 +0000" stop="20261224022118 +0000" channel="rally.tv.fast">
     <title lang="ja">Rally.TV FAST Channel (24/7 Highlights)</title>
   </programme>
 </tv>
