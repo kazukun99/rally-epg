@@ -1,32 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
-  <!-- Generated at 2026-12-19T13:18:55.856559+00:00 -->
+  <!-- Generated at 2026-12-19T18:29:56.224580+00:00 -->
   <channel id="rally.tv">
     <display-name>Rally.TV</display-name>
   </channel>
-  <programme start="20261212105149 +0000" stop="20261212114404 +0000" channel="rally.tv">
-    <title lang="ja">Rally Intermission</title>
-  </programme>
-  <programme start="20261212114404 +0000" stop="20261212123619 +0000" channel="rally.tv">
-    <title lang="ja">Season Review | WRC 2026</title>
-  </programme>
-  <programme start="20261212123619 +0000" stop="20261212131341 +0000" channel="rally.tv">
-    <title lang="ja">Episode 1: The Fog of War | More Than Machine S3</title>
-  </programme>
-  <programme start="20261212131341 +0000" stop="20261212140549 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Coates Hire Rally Australia 2013</title>
-  </programme>
-  <programme start="20261212140549 +0000" stop="20261212145804 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Coates Hire Rally Australia 2014</title>
-  </programme>
-  <programme start="20261212145804 +0000" stop="20261212155019 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Coates Hire Rally Australia 2015</title>
-  </programme>
-  <programme start="20261212155019 +0000" stop="20261212162741 +0000" channel="rally.tv">
-    <title lang="ja">Episode 1: The Fog of War | More Than Machine S3</title>
-  </programme>
   <programme start="20261212162741 +0000" stop="20261212171956 +0000" channel="rally.tv">
-    <title lang="ja">Full Event Highlights | Kennards Hire Rally Australia 2016</title>
+    <title lang="ja">Rally Intermission</title>
   </programme>
   <programme start="20261212171956 +0000" stop="20261212181211 +0000" channel="rally.tv">
     <title lang="ja">Full Event Highlights | Kennards Hire Rally Australia 2018</title>
@@ -1063,7 +1042,7 @@
   <channel id="rally.tv.fast">
     <display-name>Rally.TV FAST+</display-name>
   </channel>
-  <programme start="20261212105149 +0000" stop="20261224022118 +0000" channel="rally.tv.fast">
+  <programme start="20261212162741 +0000" stop="20261224022118 +0000" channel="rally.tv.fast">
     <title lang="ja">Rally.TV FAST Channel (24/7 Highlights)</title>
   </programme>
 </tv>
